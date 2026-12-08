@@ -1,0 +1,24 @@
+# ===== 전투 설정 =====
+combat:
+  seconds: 15              # 전투 태그 유지 시간(초)
+  kill-on-logout: true     # 전투 중 퇴장하면 사망 처리
+  blocked-commands:        # 전투 중 사용 금지 명령어 (슬래시 없이)
+    - spawn
+    - home
+    - tpa
+    - tpaccept
+    - warp
+    - back
+    - fly
+
+# ===== 보상 설정 =====
+# %killer% = 처치한 사람, %victim% = 처치당한 사람
+# 콘솔 명령어로 실행되므로 이코노미/아이템 플러그인 명령어를 그대로 쓸 수 있음
+rewards:
+  same-victim-cooldown-seconds: 300   # 같은 상대 반복 킬 보상 방지 시간
+  kill-commands:
+    - "give %killer% golden_apple 1"
+    # - "eco give %killer% 100"
+  streak-every: 5                     # N연속 킬마다 추가 보상 (0이면 끔)
+  streak-commands:
+    - "give %killer% diamond 3"
