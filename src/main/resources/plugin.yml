@@ -1,0 +1,22 @@
+name: PvPCore
+version: 1.0.0
+main: com.pvp.core.PvPCore
+api-version: '1.21'
+description: PvP 서버용 전투 로그 방지, 전적, 킬 보상 플러그인
+
+commands:
+  stats:
+    description: 전적 확인
+    usage: /stats [플레이어]
+  top:
+    description: 킬 랭킹 TOP 10
+    usage: /top
+  pvpreload:
+    description: 설정 리로드
+    usage: /pvpreload
+    permission: pvp.admin
+
+permissions:
+  pvp.admin:
+    description: PvPCore 관리자 권한 (전투 중 명령어 제한 무시 포함)
+    default: op
