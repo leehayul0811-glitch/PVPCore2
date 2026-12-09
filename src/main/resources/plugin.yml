@@ -2,7 +2,7 @@ name: PvPCore
 version: 1.0.0
 main: com.pvp.core.PvPCore
 api-version: '1.21'
-description: PvP 서버용 전투 로그 방지, 전적, 킬 보상 플러그인
+description: PvP 서버용 전투 로그 방지, 전적, 킬 보상, 자원시간/자기장 플러그인
 
 commands:
   stats:
@@ -14,6 +14,10 @@ commands:
   pvpreload:
     description: 설정 리로드
     usage: /pvpreload
+    permission: pvp.admin
+  pvpgame:
+    description: PvP 게임(자원시간/자기장) 관리
+    usage: /pvpgame <start [분] | stop | skip | status | setcenter>
     permission: pvp.admin
 
 permissions:
